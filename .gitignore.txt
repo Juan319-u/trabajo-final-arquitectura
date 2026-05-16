@@ -1,0 +1,17 @@
+# Ignorar MARS
+Mars4_5.jar
+Mars.jar
+MARS.jar
+Mars45.jar
+
+# Ignorar archivos compilados
+*.class
+
+# Ignorar archivos temporales
+*.tmp
+*.log
+
+# Ignorar outputs
+ordenado.txt
+
+#
